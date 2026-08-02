@@ -1,0 +1,11 @@
+backend/.venv/
+backend/.env
+backend/*.db
+backend/tests/*.db
+mobile/.dart_tool/
+mobile/build/
+mobile/android/.gradle/
+mobile/KulotMessenger*.apk
+mobile/KulotMessenger*.aab
+*.jks
+key.properties

@@ -1,0 +1,13 @@
+KULOT MESSENGER TRUE APK CHECKLIST
+
+[ ] Upload this project to GitHub
+[ ] Deploy render.yaml on Render
+[ ] Open the Render URL and confirm status=online
+[ ] Copy the HTTPS URL
+[ ] Build mobile/KulotMessenger-Internet.apk using that URL
+[ ] Install APK on two Android phones
+[ ] Register two different accounts
+[ ] Test using mobile data, not only the same Wi-Fi
+[ ] Upgrade the database before public release
+[ ] Configure a private signing key before Google Play upload
+[ ] Add Firebase Cloud Messaging later for notifications while the app is closed
